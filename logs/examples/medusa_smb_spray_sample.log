@@ -1,0 +1,4 @@
+# Exemplo sintético e sanitizado de log do Medusa 2.3 (cenário SMB / possível sessão guest)
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks
+ACCOUNT FOUND: [smbnt] Host: 192.168.56.101 User: lab_guest_check Password: [REDACTED] [SUCCESS (Local Account / Possible Guest Mapping)]
+ACCOUNT FOUND: [smbnt] Host: 192.168.56.101 User: lab_smb_user Password: [REDACTED] [SUCCESS]

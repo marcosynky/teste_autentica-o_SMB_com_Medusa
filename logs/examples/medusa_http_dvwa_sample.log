@@ -1,0 +1,6 @@
+# Exemplo sintético e sanitizado de log do Medusa 2.3 (cenário Web DVWA com falso positivo)
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks
+WARNING: [web-form.mod] HTTP 200 OK sem correspondência de DENY-SIGNAL; verificar redirecionamento ou PHPSESSID=[REDACTED]
+ACCOUNT FOUND: [web-form] Host: 192.168.56.104 User: lab_web_user Password: [REDACTED] [SUCCESS]
+ACCOUNT FOUND: [web-form] Host: 192.168.56.104 User: lab_web_user Password: [REDACTED] [SUCCESS]
+ERROR: [web-form.mod] Request timeout ao validar user_token=[REDACTED] no nível High do DVWA
